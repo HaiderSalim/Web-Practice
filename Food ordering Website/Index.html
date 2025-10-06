@@ -9,6 +9,7 @@
         integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
     <link rel="icon" type="image/x-icon" href="./Assets/favconlogo.png">
     <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.2/font/bootstrap-icons.css" rel="stylesheet">
 </head>
 
 <body>
@@ -69,7 +70,10 @@
                     <div class="card" style="width: 18rem; border-radius: 15px; border: none;">
                         <div class="card_img_wrapper">
                             <img src="./Assets/card img 1.png" class="card-img-top" alt="...">
-                            <span class="discount-badge">15%<small>Off</small></span>
+                            <span class="discount-badge d-flex">
+                                <h1 class="fw-bold fs-1">15</h1>
+                                <div class="pt-2"><span><small>%</small></span><span><small>Off</small></span></div>
+                            </span>
                         </div>
                         <div class="card-body" style="margin-left: -12px;">
                             <p class="card-text">Greys Vage</p>
@@ -81,7 +85,10 @@
                     <div class="card " style="width: 18rem; border-radius: 15px; border: none;">
                         <div class="card_img_wrapper">
                             <img src="./Assets/card img 2.png" class="card-img-top" alt="...">
-                            <span class="discount-badge">10%<small>Off</small></span>
+                            <span class="discount-badge d-flex">
+                                <h1 class="fw-bold fs-1">10</h1>
+                                <div class="pt-2"><span><small>%</small></span><span><small>Off</small></span></div>
+                            </span>
                         </div>
                         <div class="card-body" style="margin-left: -12px;">
                             <p class="card-text">Greys Vage</p>
@@ -93,7 +100,10 @@
                     <div class="card " style="width: 18rem;  border-radius: 15px; border: none;">
                         <div class="card_img_wrapper">
                             <img src="./Assets/card img 3.png" class="card-img-top" alt="...">
-                            <span class="discount-badge">20%<small>Off</small></span>
+                            <span class="discount-badge d-flex">
+                                <h1 class="fw-bold fs-1">25</h1>
+                                <div class="pt-2"><span><small>%</small></span><span><small>Off</small></span></div>
+                            </span>
                         </div>
                         <div class="card-body" style="margin-left: -12px;">
                             <p class="card-text">Greys Vage</p>
@@ -105,7 +115,10 @@
                     <div class="card " style="width: 18rem;  border-radius: 15px; border: none;">
                         <div class="card_img_wrapper">
                             <img src="./Assets/card img 4.png" class="card-img-top" alt="...">
-                            <span class="discount-badge">25%<small>Off</small></span>
+                            <span class="discount-badge d-flex">
+                                <h1 class="fw-bold fs-1">20</h1>
+                                <div class="pt-2"><span><small>%</small></span><span><small>Off</small></span></div>
+                            </span>
                         </div>
                         <div class="card-body" style="margin-left: -12px;">
                             <p class="card-text">Greys Vage</p>
@@ -177,7 +190,7 @@
                 </div>
             </div>
             <div class="d-flex">
-                <button class="arrow_btn" >
+                <button class="arrow_btn arrow_btn_pos">
                     <img src="Assets/arrow Icon.png" alt="">
                 </button>
                 <div class="container mt-5">
@@ -185,46 +198,626 @@
                         <div class="col-lg-2 col-md-3 col-sm-5">
                             <img src="Assets/populer item 1.png" alt="" class="populer_card_img">
                             <h5 class="fw-bold m-0">Cheese Burger</h5>
-                            <p style="color: #FFB20E; margin-bottom: 10px;"><img src="Assets/map-marker-alt.png" alt="" class="pe-2 pb-1">Burger Arena</p>
+                            <p style="color: #FFB20E; margin-bottom: 10px;"><img src="Assets/map-marker-alt.png" alt=""
+                                    class="pe-2 pb-1">Burger Arena</p>
                             <h5 class="fw-bold">$3.88</h5>
-                            <button class="populer_card_order_btn">Order Now</button>
+                            <button class="populer_card_order_btn ">Order Now</button>
                         </div>
                         <div class="col-lg-2 col-md-3 col-sm-5">
                             <img src="Assets/populer item 2.png" alt="" class="populer_card_img">
-                            <h5 class="fw-bold m-0">Cheese Burger</h5>
-                            <p style="color: #FFB20E; margin-bottom: 10px;"><img src="Assets/map-marker-alt.png" alt="" class="pe-2 pb-1">Burger Arena</p>
-                            <h5 class="fw-bold">$3.88</h5>
+                            <h5 class="fw-bold m-0">Toffe’s Cake</h5>
+                            <p style="color: #FFB20E; margin-bottom: 10px;"><img src="Assets/map-marker-alt.png" alt=""
+                                    class="pe-2 pb-1">Top Sticks</p>
+                            <h5 class="fw-bold">$4.00</h5>
                             <button class="populer_card_order_btn">Order Now</button>
                         </div>
                         <div class="col-lg-2 col-md-3 col-sm-5">
                             <img src="Assets/populer item 3.png" alt="" class="populer_card_img">
-                            <h5 class="fw-bold m-0">Cheese Burger</h5>
-                            <p style="color: #FFB20E; margin-bottom: 10px;"><img src="Assets/map-marker-alt.png" alt="" class="pe-2 pb-1">Burger Arena</p>
-                            <h5 class="fw-bold">$3.88</h5>
+                            <h5 class="fw-bold m-0">Dancake</h5>
+                            <p style="color: #FFB20E; margin-bottom: 10px;"><img src="Assets/map-marker-alt.png" alt=""
+                                    class="pe-2 pb-1">Cake World</p>
+                            <h5 class="fw-bold">$1.99</h5>
                             <button class="populer_card_order_btn">Order Now</button>
                         </div>
                         <div class="col-lg-2 col-md-3 col-sm-5">
                             <img src="Assets/populer item 4.png" alt="" class="populer_card_img">
-                            <h5 class="fw-bold m-0">Cheese Burger</h5>
-                            <p style="color: #FFB20E; margin-bottom: 10px;"><img src="Assets/map-marker-alt.png" alt="" class="pe-2 pb-1">Burger Arena</p>
-                            <h5 class="fw-bold">$3.88</h5>
+                            <h5 class="fw-bold m-0">Crispy Sandwitch</h5>
+                            <p style="color: #FFB20E; margin-bottom: 10px;"><img src="Assets/map-marker-alt.png" alt=""
+                                    class="pe-2 pb-1">Fastfood Dine</p>
+                            <h5 class="fw-bold">$3.00</h5>
                             <button class="populer_card_order_btn">Order Now</button>
                         </div>
                         <div class="col-lg-2 col-md-3 col-sm-5">
                             <img src="Assets/populer item 5.png" alt="" class="populer_card_img">
-                            <h5 class="fw-bold m-0">Cheese Burger</h5>
-                            <p style="color: #FFB20E; margin-bottom: 10px;"><img src="Assets/map-marker-alt.png" alt="" class="pe-2 pb-1">Burger Arena</p>
-                            <h5 class="fw-bold">$3.88</h5>
+                            <h5 class="fw-bold m-0">Thai Soup</h5>
+                            <p style="color: #FFB20E; margin-bottom: 10px;"><img src="Assets/map-marker-alt.png" alt=""
+                                    class="pe-2 pb-1">Foody man</p>
+                            <h5 class="fw-bold">$2.76</h5>
                             <button class="populer_card_order_btn">Order Now</button>
                         </div>
                     </div>
                 </div>
-                <button class="arrow_btn">
+                <button class="arrow_btn arrow_btn_pos">
                     <img src="Assets/arrow Icon.png" alt="" style="rotate: 180deg;">
                 </button>
             </div>
         </div>
     </section>
+    <section>
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col pt-5 text-dark">
+                    <h1>Featured Restaurants</h1>
+                </div>
+            </div>
+            <div class="row gap-0 mb-3">
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <a href="#" class="card_link">
+                        <div class="card" style="width: 18rem; border-radius: 15px; border: none;">
+                            <div class="card_img_wrapper">
+                                <img src="./Assets/Featured img.png" class="card-img-top" alt="...">
+                                <div class="d-flex featured_img_badge_wrap gap-2">
+                                    <div class="featured_img_badge pt-1 d-flex ps-3"
+                                        style="background-color: #F65900; width: 130px;">
+                                        <span><img src="Assets/discount Icon.png" alt="" class="pe-2"></span>
+                                        <h5 class="fw-bold">20% off</h5>
+                                    </div>
+                                    <div class=" featured_img_badge pt-1 d-flex ps-3"
+                                        style="background-color: #FFB20E;">
+                                        <span><img src="Assets/time icon.png" alt="" class="pe-2"></span>
+                                        <h5 class="fw-bold">Fast</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body" style="margin-left: -12px;">
+                                <div class="d-flex mb-4">
+                                    <div><img src="Assets/Foodword.png" alt=""></div>
+                                    <div class="ms-3">
+                                        <div>
+                                            <p class="card-text">Food World</p>
+                                        </div>
+                                        <div style="color: #FFB20E; font-size: larger;"><span class="pe-2 mb-4"><img
+                                                    src="Assets/star Icon.png" alt=""></span><span>46</span></div>
+                                    </div>
+                                </div>
+                                <span class="card_tag">Opens tomorrow</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <a href="#" class="card_link">
+                        <div class="card" style="width: 18rem; border-radius: 15px; border: none;">
+                            <div class="card_img_wrapper">
+                                <img src="./Assets/Featured img (1).png" class="card-img-top" alt="...">
+                                <div class="d-flex featured_img_badge_wrap gap-2">
+                                    <div class="featured_img_badge pt-1 d-flex ps-3"
+                                        style="background-color: #F65900; width: 130px;">
+                                        <span><img src="Assets/discount Icon.png" alt="" class="pe-2"></span>
+                                        <h5 class="fw-bold">15% off</h5>
+                                    </div>
+                                    <div class=" featured_img_badge pt-1 d-flex ps-3"
+                                        style="background-color: #FFB20E;">
+                                        <span><img src="Assets/time icon.png" alt="" class="pe-2"></span>
+                                        <h5 class="fw-bold">Fast</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body" style="margin-left: -12px;">
+                                <div class="d-flex mb-4">
+                                    <div><img src="Assets/PizzaPion.png" alt=""></div>
+                                    <div class="ms-3">
+                                        <div>
+                                            <p class="card-text">Pizza Pion</p>
+                                        </div>
+                                        <div style="color: #FFB20E; font-size: larger;"><span class="pe-2 mb-4"><img
+                                                    src="Assets/star Icon.png" alt=""></span><span>40</span></div>
+                                    </div>
+                                </div>
+                                <span class="card_tag">Opens tomorrow</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <a href="#" class="card_link">
+                        <div class="card" style="width: 18rem; border-radius: 15px; border: none;">
+                            <div class="card_img_wrapper">
+                                <img src="./Assets/Featured img (2).png" class="card-img-top" alt="...">
+                                <div class="d-flex featured_img_badge_wrap gap-2">
+                                    <div class="featured_img_badge pt-1 d-flex ps-3"
+                                        style="background-color: #F65900; width: 130px;">
+                                        <span><img src="Assets/discount Icon.png" alt="" class="pe-2"></span>
+                                        <h5 class="fw-bold">10% off</h5>
+                                    </div>
+                                    <div class=" featured_img_badge pt-1 d-flex ps-3"
+                                        style="background-color: #FFB20E;">
+                                        <span><img src="Assets/time icon.png" alt="" class="pe-2"></span>
+                                        <h5 class="fw-bold">Fast</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body" style="margin-left: -12px;">
+                                <div class="d-flex mb-4">
+                                    <div><img src="Assets/Dunkin'donuts.png" alt=""></div>
+                                    <div class="ms-3">
+                                        <div>
+                                            <p class="card-text">Dunkin'Donuts</p>
+                                        </div>
+                                        <div style="color: #FFB20E; font-size: larger;"><span class="pe-2 mb-4"><img
+                                                    src="Assets/star Icon.png" alt=""></span><span>20</span></div>
+                                    </div>
+                                </div>
+                                <span class="card_tag" style="background-color: #79B93C33; color: #78b93c;">Open
+                                    Now</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <a href="#" class="card_link">
+                        <div class="card" style="width: 18rem; border-radius: 15px; border: none;">
+                            <div class="card_img_wrapper">
+                                <img src="./Assets/Featured img (3).png" class="card-img-top" alt="...">
+                                <div class="d-flex featured_img_badge_wrap gap-2">
+                                    <div class="featured_img_badge pt-1 d-flex ps-3"
+                                        style="background-color: #F65900; width: 130px;">
+                                        <span><img src="Assets/discount Icon.png" alt="" class="pe-2"></span>
+                                        <h5 class="fw-bold">20% off</h5>
+                                    </div>
+                                    <div class=" featured_img_badge pt-1 d-flex ps-3"
+                                        style="background-color: #FFB20E;">
+                                        <span><img src="Assets/time icon.png" alt="" class="pe-2"></span>
+                                        <h5 class="fw-bold">Fast</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body" style="margin-left: -12px;">
+                                <div class="d-flex mb-4">
+                                    <div><img src="Assets/PizzaPion.png" alt=""></div>
+                                    <div class="ms-3">
+                                        <div>
+                                            <p class="card-text">Pizza Pion</p>
+                                        </div>
+                                        <div style="color: #FFB20E; font-size: larger;"><span class="pe-2 mb-4"><img
+                                                    src="Assets/star Icon.png" alt=""></span><span>50</span></div>
+                                    </div>
+                                </div>
+                                <span class="card_tag" style="background-color: #79B93C33; color: #78b93c;">Open
+                                    Now</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="row gap-0">
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <a href="#" class="card_link">
+                        <div class="card" style="width: 18rem; border-radius: 15px; border: none;">
+                            <div class="card_img_wrapper">
+                                <img src="./Assets/Featured img (4).png" class="card-img-top" alt="...">
+                                <div class="d-flex featured_img_badge_wrap gap-2">
+                                    <div class="featured_img_badge pt-1 d-flex ps-3"
+                                        style="background-color: #F65900; width: 130px;">
+                                        <span><img src="Assets/discount Icon.png" alt="" class="pe-2"></span>
+                                        <h5 class="fw-bold">10% off</h5>
+                                    </div>
+                                    <div class=" featured_img_badge pt-1 d-flex ps-3"
+                                        style="background-color: #FFB20E;">
+                                        <span><img src="Assets/time icon.png" alt="" class="pe-2"></span>
+                                        <h5 class="fw-bold">Fast</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body" style="margin-left: -12px;">
+                                <div class="d-flex mb-4">
+                                    <div><img src="Assets/Ruby Tuesday.png" alt=""></div>
+                                    <div class="ms-3">
+                                        <div>
+                                            <p class="card-text">Ruby Tuesday</p>
+                                        </div>
+                                        <div style="color: #FFB20E; font-size: larger;"><span class="pe-2 mb-4"><img
+                                                    src="Assets/star Icon.png" alt=""></span><span>26</span></div>
+                                    </div>
+                                </div>
+                                <span class="card_tag" style="background-color: #79B93C33; color: #78b93c;">Open
+                                    Now</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <a href="#" class="card_link">
+                        <div class="card" style="width: 18rem; border-radius: 15px; border: none;">
+                            <div class="card_img_wrapper">
+                                <img src="./Assets/Featured img (5).png" class="card-img-top" alt="...">
+                                <div class="d-flex featured_img_badge_wrap gap-2">
+                                    <div class="featured_img_badge pt-1 d-flex ps-3"
+                                        style="background-color: #F65900; width: 130px;">
+                                        <span><img src="Assets/discount Icon.png" alt="" class="pe-2"></span>
+                                        <h5 class="fw-bold">25% off</h5>
+                                    </div>
+                                    <div class=" featured_img_badge pt-1 d-flex ps-3"
+                                        style="background-color: #FFB20E;">
+                                        <span><img src="Assets/time icon.png" alt="" class="pe-2"></span>
+                                        <h5 class="fw-bold">Fast</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body" style="margin-left: -12px;">
+                                <div class="d-flex mb-4">
+                                    <div><img src="Assets/KFC.png" alt=""></div>
+                                    <div class="ms-3">
+                                        <div>
+                                            <p class="card-text">KFC</p>
+                                        </div>
+                                        <div style="color: #FFB20E; font-size: larger;"><span class="pe-2 mb-4"><img
+                                                    src="Assets/star Icon.png" alt=""></span><span>53</span></div>
+                                    </div>
+                                </div>
+                                <span class="card_tag" style="background-color: #79B93C33; color: #78b93c;">Open
+                                    Now</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <a href="#" class="card_link">
+                        <div class="card" style="width: 18rem; border-radius: 15px; border: none;">
+                            <div class="card_img_wrapper">
+                                <img src="./Assets/Featured img (6).png" class="card-img-top" alt="...">
+                                <div class="d-flex featured_img_badge_wrap gap-2">
+                                    <div class="featured_img_badge pt-1 d-flex ps-3"
+                                        style="background-color: #F65900; width: 130px;">
+                                        <span><img src="Assets/discount Icon.png" alt="" class="pe-2"></span>
+                                        <h5 class="fw-bold">10% off</h5>
+                                    </div>
+                                    <div class=" featured_img_badge pt-1 d-flex ps-3"
+                                        style="background-color: #FFB20E;">
+                                        <span><img src="Assets/time icon.png" alt="" class="pe-2"></span>
+                                        <h5 class="fw-bold">Fast</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body" style="margin-left: -12px;">
+                                <div class="d-flex mb-4">
+                                    <div><img src="Assets/Red Square.png" alt=""></div>
+                                    <div class="ms-3">
+                                        <div>
+                                            <p class="card-text">Red Square</p>
+                                        </div>
+                                        <div style="color: #FFB20E; font-size: larger;"><span class="pe-2 mb-4"><img
+                                                    src="Assets/star Icon.png" alt=""></span><span>20</span></div>
+                                    </div>
+                                </div>
+                                <span class="card_tag" style="background-color: #79B93C33; color: #78b93c;">Open
+                                    Now</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <a href="#" class="card_link">
+                        <div class="card" style="width: 18rem; border-radius: 15px; border: none;">
+                            <div class="card_img_wrapper">
+                                <img src="./Assets/Featured img (7).png" class="card-img-top" alt="...">
+                                <div class="d-flex featured_img_badge_wrap gap-2">
+                                    <div class="featured_img_badge pt-1 d-flex ps-3"
+                                        style="background-color: #F65900; width: 130px;">
+                                        <span><img src="Assets/discount Icon.png" alt="" class="pe-2"></span>
+                                        <h5 class="fw-bold">10% off</h5>
+                                    </div>
+                                    <div class=" featured_img_badge pt-1 d-flex ps-3"
+                                        style="background-color: #FFB20E;">
+                                        <span><img src="Assets/time icon.png" alt="" class="pe-2"></span>
+                                        <h5 class="fw-bold">Fast</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body" style="margin-left: -12px;">
+                                <div class="d-flex mb-4">
+                                    <div><img src="Assets/Taco Bell.png" alt=""></div>
+                                    <div class="ms-3">
+                                        <div>
+                                            <p class="card-text">Taco Bell</p>
+                                        </div>
+                                        <div style="color: #FFB20E; font-size: larger;"><span class="pe-2 mb-4"><img
+                                                    src="Assets/star Icon.png" alt=""></span><span>35</span></div>
+                                    </div>
+                                </div>
+                                <span class="card_tag" style="background-color: #79B93C33; color: #78b93c;">Open
+                                    Now</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="row justify-content-center mt-5">
+                <div class="viewall_btn">
+                    <span>View All</span>
+                    <span><img src="Assets/arrow Icon.png" alt="" style="rotate: 180deg; height: 20px;"
+                            class="pt-1"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container mt-5 mb-5">
+            <div class="row d-flex">
+                <div class="text-dark d-flex">
+                    <div>
+                        <h1>Search by Food</h1>
+                    </div>
+                    <div class="ms-auto mt-3">
+                        <a href="#" class="viewall_link me-3">View All ></a>
+                    </div>
+                    <div class="me-3">
+                        <button class="arrow_btn" style="width: 50px !important; height: 50px;">
+                            <img src="Assets/arrow Icon.png" alt="">
+                        </button>
+                    </div>
+                    <div>
+                        <button class="arrow_btn" style="width: 50px !important; height: 50px;">
+                            <img src="Assets/arrow Icon.png" alt="" style="rotate: 180deg;">
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="row d-flex mt-5">
+                <div class="col-lg-2 col-md-3 col-sm-4 text-center">
+                    <div>
+                        <img src="Assets/search food img (1).png" alt="" class="food_card_img">
+                        <h5 class="fw-bold mt-3">Pizza</h5>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-sm-4 text-center">
+                    <div>
+                        <img src="Assets/search food img (2).png" alt="" class="food_card_img">
+                        <h5 class="fw-bold mt-3">Burger</h5>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-sm-4 text-center">
+                    <div>
+                        <img src="Assets/search food img (3).png" alt="" class="food_card_img">
+                        <h5 class="fw-bold mt-3">Noodles</h5>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-sm-4 text-center">
+                    <div>
+                        <img src="Assets/search food img (4).png" alt="" class="food_card_img">
+                        <h5 class="fw-bold mt-3">Sub-sandiwch</h5>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-sm-4 text-center">
+                    <div>
+                        <img src="Assets/search food img (5).png" alt="" class="food_card_img">
+                        <h5 class="fw-bold mt-3">Chowmein</h5>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-sm-4 text-center">
+                    <div>
+                        <img src="Assets/search food img (6).png" alt="" class="food_card_img">
+                        <h5 class="fw-bold mt-3">Steak</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container-fluid justify-content-center d-flex align-items-center"
+            style="background-color: #FEEFD0; height: 500px;">
+            <div class="row bg-light benefits_icon_section d-flex justify-content-center align-items-center">
+                <div class="col-lg-3 col-md-12 col-sm-12 ps-0 pt-5 pb-5 d-flex ">
+                    <div><img src="Assets/daily disco Icon.png" alt="" class="img-fluid"></div>
+                    <div class="ms-3 mt-4 pe-2" style="border-right: solid 2px lightgray;">
+                        <h4 class="fw-bold fancy_text fs-2">Daily<br>Discounts</h4>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-12 col-sm-12 ps-0 pt-5 pb-5 d-flex">
+                    <div><img src="Assets/Live tracing Icon.png" alt="" class="img-fluid"></div>
+                    <div class="ms-3 mt-4 pe-4" style="border-right: solid 2px lightgray;">
+                        <h4 class="fw-bold fancy_text fs-2">Live<br>Tracing</h4>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-12 col-sm-12 ps-0 pt-5 pb-5 d-flex">
+                    <div><img src="Assets/Quick delivery Icon.png" alt="" class="img-fluid"></div>
+                    <div class="ms-3 mt-4 pe-4">
+                        <h4 class="fw-bold fancy_text fs-2">Quick<br>Delivery</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container-fluid app_ad_section_img d-flex justify-content-center align-items-end">
+            <div class="row d-flex justify-content-center align-items-center w-75">
+                <div class="col-lg-6 col-md-12 col-sm-12 d-md-none d-sm-none d-lg-block">
+                    <img src="Assets/phone pre-view.png" alt="" width="500px" class="img-fluid">
+                </div>
+                <div class="col-lg-6 col-md-12 col-sm-12">
+                    <h1 class="fancy_text fw-bold">Install the App</h1>
+                    <p class="w-75 pt-2">It's never been easier to order food. Look for the finest discounts and you'll
+                        be lost in a world of delectable food.</p>
+                    <span class="d-flex pt-5">
+                        <a href=""><img src="Assets/Google play.png" alt="" class="app_store_img me-3"></a>
+                        <a href=""><img src="Assets/App store.png" alt="" class="app_store_img"></a>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container mt-5">
+            <div class="row banner_section d-flex">
+                <div class="col-lg-4 col-md-12 col-sm-12 d-flex flex-column justify-content-around">
+                    <div class="row banner_section_text ps-5">
+                        <h1 class="fw-bold">
+                            Best deals <v class="fancy_text">Crispy Sandwiches</v>
+                        </h1>
+                        <p>Enjoy the large size of sandwiches. Complete perfect slice of sandwiches.</p>
+                    </div>
+                    <div class="row mt-5 d-flex justify-content-center">
+                        <button class="banner_section_btn">PROCEED TO ORDER<img src="Assets/arrow Icon.png" alt=""
+                                style="width: 7px; rotate: 180deg; padding-top: 3px; margin-left: 5px;"></button>
+                    </div>
+                </div>
+                <div class="col-lg-8 col-md-12 col-sm-12 banner_section_img"
+                    style="background-image: url(Assets/banner\ img\ 1.jpg);"></div>
+            </div>
+            <div class="row banner_section d-flex">
+                <div class="col-lg-8 col-md-12 col-sm-12 banner_section_img"
+                    style="border-radius: 15px 0px 0px 15px; background-image: url(Assets/banner\ img\ 2.png);"></div>
+                <div class="col-lg-4 col-md-12 col-sm-12 d-flex flex-column justify-content-around">
+                    <div class="row banner_section_text ps-5">
+                        <h1 class="fw-bold">
+                            Celebrate parties with<v class="fancy_text"> Fried Chicken</v>
+                        </h1>
+                        <p>Get the best fried chicken smeared with a lip smacking lemon chili flavor. Check out best
+                            deals for fried chicken.</p>
+                    </div>
+                    <div class="row mt-5 d-flex justify-content-center">
+                        <button class="banner_section_btn">PROCEED TO ORDER<img src="Assets/arrow Icon.png" alt=""
+                                style="width: 7px; rotate: 180deg; padding-top: 3px; margin-left: 5px;"></button>
+                    </div>
+                </div>
+            </div>
+            <div class="row banner_section d-flex">
+                <div class="col-lg-4 col-md-12 col-sm-12 d-flex flex-column justify-content-around">
+                    <div class="row banner_section_text ps-5">
+                        <h1 class="fw-bold">
+                            Wanna eat hot & spicy <v class="fancy_text">Pizza?</v>
+                        </h1>
+                        <p>Pair up with a friend and enjoy the hot and crispy pizza pops. Try it with the best deals.
+                        </p>
+                    </div>
+                    <div class="row mt-5 d-flex justify-content-center">
+                        <button class="banner_section_btn">PROCEED TO ORDER<img src="Assets/arrow Icon.png" alt=""
+                                style="width: 7px; rotate: 180deg; padding-top: 3px; margin-left: 5px;"></button>
+                    </div>
+                </div>
+                <div class="col-lg-8 col-md-12 col-sm-12 banner_section_img"
+                    style="background-image: url(Assets/banner\ img\ 3.png);"></div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container-fluid d-flex flex-column align-items-center justify-content-around text-center"
+            style="background-image: url(Assets/footerbanner.jpg); background-size: 130%; background-position: -200px -400px; height: 350px; margin-top: 100px;">
+            <span>
+                <h1 class="fw-bolder text-light">Are you ready to order with<br>the best deals?</h1>
+            </span>
+            <span><button class="banner_section_btn"
+                    style="background-color: #ff5e00; background-image: none; width: 300px;">PROCEED TO ORDER<img
+                        src="Assets/arrow Icon.png" alt=""
+                        style="width: 7px; rotate: 180deg; padding-top: 3px; margin-left: 5px;"></button></span>
+        </div>
+    </section>
+    <footer class="container-fluid">
+        <div class="container">
+            <!-- Top Cities -->
+            <div class="row mb-5">
+                <div class="col-12">
+                    <h6 class="footer-title">Our top cities</h6>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <ul class="list-unstyled">
+                        <li>San Francisco</li>
+                        <li>Miami</li>
+                        <li>San Diego</li>
+                        <li>East Bay</li>
+                        <li>Long Beach</li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <ul class="list-unstyled">
+                        <li>Los Angeles</li>
+                        <li>Washington DC</li>
+                        <li>Seattle</li>
+                        <li>Portland</li>
+                        <li>Nashville</li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <ul class="list-unstyled">
+                        <li>New York City</li>
+                        <li>Orange County</li>
+                        <li>Atlanta</li>
+                        <li>Charlotte</li>
+                        <li>Denver</li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <ul class="list-unstyled">
+                        <li>Chicago</li>
+                        <li>Phoenix</li>
+                        <li>Las Vegas</li>
+                        <li>Sacramento</li>
+                        <li>Oklahoma City</li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <ul class="list-unstyled">
+                        <li>Columbus</li>
+                        <li>New Mexico</li>
+                        <li>Albuquerque</li>
+                        <li>Sacramento</li>
+                        <li>New Orleans</li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="border-secondary">
+
+            <!-- Bottom Section -->
+            <div class="row mt-4">
+                <div class="col-md-3 mb-4">
+                    <h6 class="footer-title">Company</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Team</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h6 class="footer-title">Contact</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Help & Support</a></li>
+                        <li><a href="#">Partner with us</a></li>
+                        <li><a href="#">Ride with us</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h6 class="footer-title">Legal</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Refund & Cancellation</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h6 class="footer-title">Follow us</h6>
+                    <div class="mb-3">
+                        <a href="#"><i class="bi bi-instagram me-2"></i></a>
+                        <a href="#"><i class="bi bi-facebook me-2"></i></a>
+                        <a href="#"><i class="bi bi-twitter"></i></a>
+                    </div>
+
+                    <p class="mb-2 small">Receive exclusive offers in your mailbox</p>
+                    <div class="d-flex gap-3">
+                        <input type="email" class="form-control subscribe-input" placeholder="Enter your email">
+                        <button class="btn btn-subscribe">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom d-flex text-center mt-4">
+                <p class="mb-0">All rights Reserved © <strong>Your Company, 2021</strong></p>
+                <p class="mb-0 ms-auto">Made with ❤️ by <strong>Themewagon</strong></p>
+            </div>
+        </div>
+    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
